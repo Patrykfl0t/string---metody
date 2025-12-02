@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+	<head>
+		<meta charset="UTF-8" />
+		<title>String - metody</title>
+		<link
+			rel="stylesheet"
+			href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+			integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+			crossorigin="anonymous"
+		/>
+		<link rel="stylesheet" href="style/style.css" />
+		<script src="script/script.js"></script>
+		<script
+			src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+			integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+			crossorigin="anonymous"
+		></script>
+		<script
+			src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+			integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+			crossorigin="anonymous"
+		></script>
+		<script
+			src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+			integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+			crossorigin="anonymous"
+		></script>
+	</head>
+	<body>
+		<div id="kontener" class="container-fluid">
+			<header class="border-bottom border-danger">
+				<h1 class="text-center text-info">Metody obiektu string</h1>
+			</header>
+			<section class="row p-1 bg-primary">
+				<form action="#" id="form1" class="col-md-4 justify-content-center">
+					<label for="tekst" class="text-warning">
+						wpisz przetwarzany tekst:
+					</label>
+					<input
+						type="text"
+						id="tekst"
+						class="form-control"
+						value="Ala ma kota, kot ma Alę"
+					/>
+					<label for="parametr" class="text-warning">
+						wpisz odpowiednie parametry (odzielają je ","):
+					</label>
+					<input type="text" id="parametr" class="form-control" />
+				</form>
+				<aside class="col-md-8 card justify-content-center bg-primary">
+					<p id="wynik" class="text-center h4 text-warning">&nbsp;</p>
+				</aside>
+			</section>
+			<div class="row align-items-center">
+				<section
+					class="col-12 col-md-4 row jumbotron flex-row flex-md-column justify-content-center align-items-md-center"
+				>
+					<button
+						class="btn btn-success"
+						data-toggle="tooltip"
+						data-placement="top"
+						title="Oblicza długość tekstu"
+						id="dlugosc"
+					>
+						length
+					</button>
+					<button class="btn btn-success" id="charat">charAt</button>
+					<button class="btn btn-success" id="charcode">charCodeAt</button>
+					<button class="btn btn-success" id="toUp">toUpperCase</button>
+					<button class="btn btn-success" id="toLow">toLowerCase</button>
+					<button class="btn btn-success" id="indeks">indexOf</button>
+					<button class="btn btn-success" id="lastIndeks">lastIndexOf</button>
+					<button class="btn btn-success" id="subst">substr</button>
+					<button class="btn btn-success" id="substr">substring</button>
+					<button class="btn btn-success" id="slice">slice</button>
+					<button class="btn btn-success" id="repl">replace</button>
+				</section>
+				<aside class="col-md-8 jumbotron bg-warning justify-content-center">
+					<h1 class="text-danger">opis metody</h1>
+					<hr class="bg-primary" />
+					<p id="opis" class="text-info text-justify"></p>
+				</aside>
+			</div>
+			<footer class="col-12 h4 text-center text-info border-top border-info">
+				&copy Me XXI c.
+			</footer>
+		</div>
+		<script src="script.js"></script>
+	</body>
+</html>
